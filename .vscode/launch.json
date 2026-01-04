@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run engine-runtime",
+      "type": "cppvsdbg",
+      "request": "launch",
+
+      "program": "${command:cmake.launchTargetPath}",
+      "cwd": "${command:cmake.launchTargetDirectory}",
+
+      "environment": [
+         {
+    "name": "PATH",
+    "value": "${env:G_NINJA};${command:cmake.buildDirectory}/vcpkg_installed/x64-windows/bin;${env:PATH}"
+  },
+     {
+          "name": "VK_ADD_LAYER_PATH",
+          "value": "${command:cmake.buildDirectory}/vcpkg_installed/x64-windows/bin"
+        },
+        {
+          "name": "VK_LAYER_PATH",
+          "value": "${command:cmake.buildDirectory}/vcpkg_installed/x64-windows/bin"
+        }
+      ],
+
+      "console": "integratedTerminal"
+    }
+  ]
+}

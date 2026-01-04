@@ -1,0 +1,22 @@
+{
+  "version": 3,
+
+  "configurePresets": [
+    {
+      "name": "cpp-learn",
+      "displayName": "cpp learn",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/cpp-learn",
+
+      "cacheVariables": {
+          "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_C_COMPILER": "clang-cl",
+        "CMAKE_CXX_COMPILER": "clang-cl",
+        
+        "CMAKE_MAKE_PROGRAM":"${env:G_NINJA}/ninja.exe",
+        "CMAKE_TOOLCHAIN_FILE": "${env:G_VCPKG_CMAKE}/vcpkg.cmake",
+        "VCPKG_TARGET_TRIPLET": "x64-windows"
+      }
+    }
+  ]
+}

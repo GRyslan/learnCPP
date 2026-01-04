@@ -1,0 +1,9 @@
+{
+  "cmake.useCMakePresets": "always",
+  "cmake.configureOnOpen": true,
+  "cmake.generator": "Ninja",
+  "cmake.buildDirectory": "${workspaceFolder}/build/${presetName}",
+  
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true
+}
